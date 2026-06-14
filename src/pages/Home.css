@@ -1,0 +1,124 @@
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a472a 0%, #0f2818 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.home-content {
+  background: linear-gradient(135deg, rgba(31, 94, 61, 0.9) 0%, rgba(20, 50, 40, 0.95) 100%);
+  border: 3px solid #ffd700;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 600px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  color: #fff;
+}
+
+.home-titulo {
+  font-size: 3rem;
+  color: #ffd700;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  letter-spacing: 2px;
+}
+
+.home-descricao {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.home-regras {
+  background: rgba(20, 50, 40, 0.7);
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.home-regras h2 {
+  color: #ffd700;
+  margin-top: 0;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.home-regras ul {
+  list-style: none;
+  padding: 0;
+}
+
+.home-regras li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid #ffd700;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.home-botao {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a472a;
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+}
+
+.home-botao:hover {
+  background: linear-gradient(135deg, #ffed4e 0%, #ffd700 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+}
+
+.home-botao:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4);
+}
+
+@media (max-width: 600px) {
+  .home-content {
+    padding: 25px;
+  }
+
+  .home-titulo {
+    font-size: 2rem;
+  }
+
+  .home-descricao {
+    font-size: 1rem;
+  }
+
+  .home-regras {
+    padding: 15px;
+  }
+
+  .home-regras li {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+}
+
+.home-botao,
+.home-botao:visited,
+.home-botao:hover,
+.home-botao:active {
+  display: block;
+  text-decoration: none;
+  color: #1a472a;
+}
